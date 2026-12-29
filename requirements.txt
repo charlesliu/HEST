@@ -1,0 +1,7 @@
+# HEST proton arc optimization - Python dependencies
+# Tested on Python 3.9+; lower bounds only, no hard version pins.
+numpy>=1.21
+scipy>=1.7
+h5py>=3.4
+matplotlib>=3.4
+mat73>=0.6.0
